@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>猛料原创视频_原创短剧实拍_猛料创作团队</title>
+<meta name="description" content="猛料原创视频专注原创短剧、人物纪实与城市观察，提供猛料原创视频幕后解析、创作团队介绍与观看指南。">
+<meta name="keywords" content="猛料原创视频,原创短剧,原创实拍,猛料创作团队">
+<link rel="canonical" href="https://www.mengliaoyuanchuang.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="猛料原创视频_原创短剧实拍_猛料创作团队">
+<meta property="og:description" content="猛料原创视频：原创短剧、人物纪实与城市观察，看清每一个镜头背后的创作逻辑。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2b4d7e;
+  --brand-2:#3f7bbf;
+  --brand-soft:#e8f0fa;
+  --ink:#141d2b;
+  --ink-2:#3b4859;
+  --ink-3:#6b7789;
+  --line:#dbe3ee;
+  --bg:#f5f8fc;
+  --white:#ffffff;
+  --accent:#c2541c;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,52,88,.10);
+  --shadow-lg:0 16px 44px rgba(27,52,88,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:12px;top:12px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.15rem,1rem + .8vw,1.5rem);
+  font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;white-space:nowrap;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:var(--white);
+  color:var(--brand);font-size:1.35rem;line-height:1;padding:.35rem .6rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.96)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem 0;position:relative;text-decoration:none;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--brand-2);
+  transition:right .25s ease;
+}
+.nav a:hover::after,.nav a.active::after{right:0}
+.nav a:hover,.nav a.active{color:var(--brand)}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-right:.4rem}
+.search-box input{
+  width:clamp(120px,16vw,190px);padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:var(--white);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(1200px 480px at 82% -10%,rgba(63,123,191,.28),transparent 60%),
+    radial-gradient(900px 400px at 5% 110%,rgba(194,84,28,.14),transparent 60%),
+    linear-gradient(160deg,#12233d 0%,#1d3557 55%,#27508a 100%);
+  color:#eef4fc;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  border-bottom:4px solid var(--brand-2);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,1.2rem + 3vw,3.1rem);line-height:1.22;margin:0 0 .9rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 span{color:#9ec6f5}
+.hero p.lead{font-size:clamp(.98rem,.9rem + .35vw,1.12rem);color:#cfdcee;margin:0 0 1.5rem;max-width:52ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.tag-pill{
+  border:1px solid rgba(158,198,245,.45);border-radius:999px;padding:.28rem .85rem;font-size:.82rem;
+  color:#d8e6f8;background:rgba(255,255,255,.06);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.68rem 1.5rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 24px rgba(194,84,28,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(194,84,28,.45);text-decoration:none;background:#d2642b}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e7f0fb;border-color:rgba(231,240,251,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-caption{
+  position:absolute;left:0;right:0;bottom:0;padding:.85rem 1rem;font-size:.84rem;color:#eaf2fb;
+  background:linear-gradient(to top,rgba(8,18,32,.88),rgba(8,18,32,0));
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.7rem .8rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.78rem;color:#b9cbe2}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{margin-bottom:2rem;max-width:70ch}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);margin:0 0 .7rem;line-height:1.3;color:var(--ink)}
+.section-head p{color:var(--ink-3);margin:0;font-size:.97rem}
+.alt-bg{background:var(--white)}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.87rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* card grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 2px 10px rgba(27,52,88,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd3ee}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,35,61,.86);color:#e8f1fb;
+  font-size:.74rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.4;color:var(--ink)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-3);line-height:1.7}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;padding-top:.4rem}
+.card-meta .k{font-size:.76rem;color:var(--brand-2);background:var(--brand-soft);border-radius:6px;padding:.15rem .5rem;font-weight:600}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.is-liked{background:#fdecec;border-color:#f0b0b0;color:#c62828}
+.fav-btn.is-faved{background:#fff6e6;border-color:#e6c48a;color:#b3741a}
+.fav-btn.is-faved::after{content:" 已收藏"}
+.empty-msg{color:var(--ink-3);font-size:.95rem;padding:1.4rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);width:100%}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.about-text h3{font-size:1.15rem;margin:1.4rem 0 .5rem;color:var(--brand)}
+.about-text p{color:var(--ink-2);font-size:.96rem;margin:0 0 .9rem}
+.about-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.fact-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;transition:transform .2s ease,box-shadow .2s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);-webkit-text-stroke:1px #b7cdea;
+  display:block;margin-bottom:.4rem;line-height:1;
+}
+.step h3{font-size:1rem;margin:0 0 .45rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-3)}
+
+/* faq */
+.faq{max-width:900px}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-item.active{border-color:#bcd3ee;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;color:var(--ink);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .mark{flex:none;color:var(--brand-2);font-size:1.15rem;transition:transform .25s ease}
+.faq-item.active .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.active .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-3)}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1.05rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bcd3ee;box-shadow:var(--shadow)}
+.news-date{
+  background:var(--brand-soft);color:var(--brand);border-radius:10px;padding:.4rem .55rem;text-align:center;
+  font-weight:800;font-size:.78rem;line-height:1.25;min-width:64px;
+}
+.news-date b{display:block;font-size:1.15rem}
+.news-item h3{font-size:1rem;margin:0 0 .35rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-3)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#1d3557,#27508a 60%,#33628f);
+  color:#eef4fc;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{font-size:clamp(1.3rem,1rem + 1.2vw,1.9rem);margin:0 0 .8rem;color:#fff}
+.cta p{color:#c8d9ee;max-width:60ch;margin:0 auto 1.6rem;font-size:.96rem}
+.cta .hero-actions{justify-content:center}
+
+/* footer */
+.site-footer{background:#101c2e;color:#9fb2c9;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.site-footer h4{color:#e6eefa;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#9fb2c9;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;line-height:1.8;margin:0 0 .8rem;max-width:34ch}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;font-size:.82rem;color:#7d8fa8}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12233d;color:#eef4fc;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);transition:opacity .25s,transform .25s;z-index:80;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand);font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats{max-width:none}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;order:5;border-top:1px solid var(--line);margin-top:.5rem;padding:.6rem 0 0;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.55rem .3rem;border-bottom:1px solid var(--line)}
+  .nav a::after{display:none}
+  .search-box{order:4;width:100%;margin-right:0;margin-top:.4rem}
+  .search-box input{flex:1;width:auto}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-date{display:inline-flex;gap:.4rem;align-items:baseline;justify-self:start}
+  .news-date b{font-size:.95rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="猛料原创视频 首页">
+      <span class="dot" aria-hidden="true"></span>猛料原创视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works" class="active">原创片单</a></li>
+        <li><a href="#studio">创作团队</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内片单搜索">
+      <input type="search" id="searchInput" placeholder="搜索片名、题材或导演" aria-label="输入要搜索的猛料原创视频关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 id="heroTitle">猛料原创视频，用实拍讲有分量的故事</h1>
+        <p class="lead">猛料原创视频聚焦原创短剧、人物纪实与城市观察三类内容，坚持真实场景实拍、原创脚本打磨与电影化镜头语言，让每一次开机都指向可被回看的故事。</p>
+        <div class="hero-tags">
+          <span class="tag-pill">原创剧本</span>
+          <span class="tag-pill">实景拍摄</span>
+          <span class="tag-pill">人物纪实</span>
+          <span class="tag-pill">城市观察</span>
+          <span class="tag-pill">电影化调色</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览原创片单</a>
+          <a class="btn btn-ghost" href="#studio">了解创作团队</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86</b><span>已上线原创短片</span></div>
+          <div><b>12</b><span>签约创作者</span></div>
+          <div><b>3</b><span>实景拍摄基地</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=1200&q=70" width="1200" height="825" alt="猛料原创视频拍摄现场，摄影师手持稳定器拍摄演员走位画面" loading="eager">
+        <figcaption class="hero-caption">猛料原创视频 2026 冬季实景拍摄现场，镜头组在黄昏光线下完成长镜头调度。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" class="alt-bg" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Original Works</span>
+        <h2 id="worksTitle">猛料原创视频片单：三个方向，一批持续更新的原创作品</h2>
+        <p>每一部猛料原创视频都经过不少于三轮剧本围读，题材覆盖城市生活、职业观察与人物纪实。点击下方标签筛选你想看的类型，也可以用右上角搜索框按片名或主创检索。</p>
+      </div>
+
+      <div class="chips" id="filterChips" role="group" aria-label="按题材筛选原创视频">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="drama" aria-pressed="false">原创短剧</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">人物纪实</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市观察</button>
+      </div>
+
+      <div class="cards" id="worksList" aria-live="polite">
+        <article class="card" data-cat="drama" data-keywords="雨夜 代驾 短片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="猛料原创短剧《雨夜代驾》雨中路口的实拍场景，霓虹倒映在湿地面" loading="lazy">
+            <span class="badge">原创短剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《雨夜代驾》</h3>
+            <p>十二分钟的夜间叙事，用一名代驾司机的视角串起三条陌生人的故事线，全程实景拍摄，几乎不依赖后期特效。</p>
+            <div class="card-meta">
+              <span class="k">导演 林述</span>
+              <button class="like-btn" data-likes="128" aria-pressed="false">👍 128</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="修表 手艺人 纪实">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="猛料原创视频人物纪实作品《齿轮之外》中修表师在台灯下修理机械表" loading="lazy">
+            <span class="badge">人物纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>《齿轮之外》</h3>
+            <p>跟拍一位从业三十年的修表师四十天，记录他如何在高倍放大镜下守住一门慢手艺，以及他与年轻学徒之间的观念碰撞。</p>
+            <div class="card-meta">
+              <span class="k">导演 周砚</span>
+              <button class="like-btn" data-likes="96" aria-pressed="false">👍 96</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="早市 城市 清晨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="猛料原创视频城市观察《六点零七分》拍摄的清晨早市街道与摊贩" loading="lazy">
+            <span class="badge">城市观察</span>
+          </div>
+          <div class="card-body">
+            <h3>《六点零七分》</h3>
+            <p>以固定机位连续记录一座城市清晨的第一小时，不加旁白，只用环境声与跟拍镜头呈现早市、公交与写字楼之间的节奏差。</p>
+            <div class="card-meta">
+              <span class="k">导演 陈屿</span>
+              <button class="like-btn" data-likes="74" aria-pressed="false">👍 74</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-keywords="夜班 医院 群像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="猛料原创短剧《夜班十二小时》在医院走廊拍摄的夜戏灯光效果" loading="lazy">
+            <span class="badge">原创短剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜班十二小时》</h3>
+            <p>医务题材群像短剧，脚本取材自多段真实职业观察访谈，把一个值班夜拆成六个小节，节奏克制而紧绷。</p>
+            <div class="card-meta">
+              <span class="k">导演 林述</span>
+              <button class="like-btn" data-likes="163" aria-pressed="false">👍 163</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="外卖 骑手 一天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="猛料原创视频纪实《骑行十二小时》跟拍骑手在傍晚街头取餐的镜头" loading="lazy">
+            <span class="badge">人物纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>《骑行十二小时》</h3>
+            <p>镜头固定在一位骑手身后十二小时，不刻意制造冲突，只记录订单、天气、路况与人情之间的细小变化。</p>
+            <div class="card-meta">
+              <span class="k">导演 周砚</span>
+              <button class="like-btn" data-likes="57" aria-pressed="false">👍 57</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="老巷 改造 居民">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="猛料原创视频城市观察《巷子里的梯子》拍摄老巷改造中的居民日常" loading="lazy">
+            <span class="badge">城市观察</span>
+          </div>
+          <div class="card-body">
+            <h3>《巷子里的梯子》</h3>
+            <p>拍摄一条老巷在改造前的九十天，串联起住户、施工队与街角店主三种视角，最后留下同一机位的六个时间切片。</p>
+            <div class="card-meta">
+              <span class="k">导演 陈屿</span>
+              <button class="like-btn" data-likes="88" aria-pressed="false">👍 88</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg" hidden>没有找到匹配的猛料原创视频，试试更换关键词，例如“雨夜”或“纪实”。</p>
+    </div>
+  </section>
+
+  <!-- Studio -->
+  <section id="studio" aria-labelledby="studioTitle">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <span class="eyebrow">Our Studio</span>
+        <h2 id="studioTitle">关于猛料原创视频创作组</h2>
+        <p>猛料原创视频是一支以实拍为底色的创作团队，成立以来坚持“先有观察，再做剧本”。我们把大量时间放在前期走访与田野笔记上，剧本角色往往能在真实人物身上找到影子。</p>
+        <h3>我们坚持的三件事</h3>
+        <p>第一，场景尽量真实。能去现场就不搭景，能用手持就不上轨道，让画面保留生活本身的颗粒感。第二，镜头克制。我们更愿意让演员用停顿和眼神完成表达，而不是用密集的剪辑替观众下结论。第三，剪辑服从情绪。一部猛料原创视频成片之后，会经过至少两次独立的粗剪复盘，确保节奏与主题始终一致。</p>
+        <ul class="fact-list">
+          <li>剧本围读制度：每部作品不少于三轮全员围读，重点打磨人物动机。</li>
+          <li>实景优先原则：2026 年片单中，78% 的镜头在真实场景中完成。</li>
+          <li>声画并重：同期录音覆盖率保持在九成以上，配乐只做最后点缀。</li>
+          <li>创作者孵化：每年开放两次创作者投稿通道，优秀方案进入拍摄排期。</li>
+        </ul>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="猛料原创视频创作组在监看设备前讨论镜头构图的工作场景" loading="lazy">
+        <figcaption style="padding:.7rem 1rem;font-size:.84rem;color:#6b7789;background:#fff;margin:0;">猛料原创视频创作组围读会现场，主创正在调整分镜表。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="alt-bg" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How We Make It</span>
+        <h2 id="processTitle">一部猛料原创视频的诞生过程</h2>
+        <p>从一句观察到成片上线，通常需要八到十四周。流程公开透明，也让每一位参与创作的人清楚自己站在哪一环。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>田野观察</h3>
+          <p>选题立项前，创作者先进入真实场景走访，积累素材与人物关系，判断这个故事是否值得被记录。</p>
+        </div>
+        <div class="step">
+          <h3>剧本围读</h3>
+          <p>剧本完成后进入三轮围读，演员与导演共同修正台词、动机和节奏，删掉不必要的解释性内容。</p>
+        </div>
+        <div class="step">
+          <h3>实景拍摄</h3>
+          <p>按分镜表分区拍摄，优先使用自然环境光与同期声，保留现场气口，减少后期修饰的痕迹。</p>
+        </div>
+        <div class="step">
+          <h3>精剪与调色</h3>
+          <p>经过两轮粗剪复盘，确定叙事结构后再完成调色、声音设计与字幕校对，最后统一发布。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="newsTitle">猛料原创视频近期动态</h2>
+        <p>片场手记、排期公告与创作访谈，都在这里持续更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>18</b><span>12月</span></div>
+          <div>
+            <h3>冬季新片单公布：四部猛料原创视频进入后期</h3>
+            <p>包括《夜班十二小时》第二季与两部人物纪实短片，预计在明年一季度陆续上线，具体排期以站内公告为准。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>05</b><span>12月</span></div>
+          <div>
+            <h3>创作组开放新一轮投稿通道</h3>
+            <p>面向独立创作者征集职业观察与城市生活两个方向的方案，入选方案将获得实景拍摄支持与完整后期资源。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>22</b><span>11月</span></div>
+          <div>
+            <h3>片场手记：一场雨戏拍了十七遍</h3>
+            <p>《雨夜代驾》中最受讨论的路口长镜头，团队连续两晚蹲守同一位置，只为等到路面反光与车流都合适的几分钟。</p>
+          </div>
+        </article>
+      </div>
+      <div class="section-head" style="margin-top:2.4rem;">
+        <h2>我们需要什么样的创作者</h2>
+        <p>如果你擅长观察、能写能拍、愿意为一个真实细节反复修改，欢迎加入猛料原创视频的创作群。我们更看重耐心与判断力，而不是设备清单的长短。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于猛料原创视频的常见问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">猛料原创视频的内容更新频率是怎样的？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前保持每月一到两部原创短片上线，人物纪实系列会跟随拍摄周期灵活安排。重大更新会提前在动态资讯栏公布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的原创脚本吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。每年开放两次投稿窗口，提交方案时应包含故事梗概、人物关系与拍摄可行性说明。通过初筛的方案会进入围读环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单中的点赞与收藏会保存吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞和收藏状态会在当前访问期间保留，方便你标记感兴趣的猛料原创视频；刷新页面后会恢复初始状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">视频中的场景与人物是否经过授权？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有实拍场景均提前沟通并取得许可，纪实作品中出镜人物也签署了肖像使用同意书，部分敏感信息做了必要处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把下一个值得记录的故事交给猛料原创视频</h2>
+        <p>无论你是观众、受访者还是创作者，都可以从一部短片开始认识我们。浏览片单、留言反馈，或者把你的观察写成方案寄给我们。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+          <a class="btn btn-ghost" href="#works">回到原创片单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>猛料原创视频</h4>
+        <p>一支专注原创短剧、人物纪实与城市观察的实拍团队，用克制的镜头记录真实发生的生活现场。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#works">原创片单</a></li>
+          <li><a href="#studio">创作团队</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材方向</h4>
+        <ul>
+          <li><a href="#works">原创短剧</a></li>
+          <li><a href="#works">人物纪实</a></li>
+          <li><a href="#works">城市观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作与反馈</h4>
+        <ul>
+          <li><a href="#faq">投稿须知</a></li>
+          <li><a href="#news">片场手记</a></li>
+          <li><a href="#studio">团队介绍</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 猛料原创视频 版权所有</span>
+      <span>保留所有权利｜内容以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"猛料原创视频",
+  "url":"https://www.mengliaoyuanchuang.example/",
+  "description":"猛料原创视频专注原创短剧、人物纪实与城市观察，提供原创实拍短片与幕后创作解析。",
+  "foundingDate":"2021",
+  "areaOfServed":"CN",
+  "sameAs":["https://www.mengliaoyuanchuang.example/works"],
+  "makesOffer":{
+    "@type":"Offer",
+    "itemOffered":{
+      "@type":"CreativeWorkSeries",
+      "name":"猛料原创视频原创短片系列",
+      "genre":["原创短剧","人物纪实","城市观察"]
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"猛料原创视频",
+  "url":"https://www.mengliaoyuanchuang.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mengliaoyuanchuang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 2. 标签筛选 + 搜索过滤 */
+  var chips=document.querySelectorAll('#filterChips .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#worksList .card'));
+  var emptyMsg=document.getElementById('emptyMsg');
+  var currentFilter='all';
+  var keyword='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentFilter==='all')||card.getAttribute('data-cat')===currentFilter;
+      var kw=keyword.trim().toLowerCase();
+      var text=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyMsg.hidden=visible>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：'+chip.textContent);
+    });
+  });
+
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    keyword=searchInput.value;
+    applyFilter();
+    if(keyword.trim()===''){
+      showToast('请输入片名、题材或导演关键词');
+    }else{
+      var n=cards.filter(function(c){return c.style.display!=='none';}).length;
+      showToast(n>0?('找到 '+n+' 部相关作品'):'未找到匹配内容，请更换关键词');
+      document.getElementById('works').scrollIntoView({behavior:'smooth'});
+    }
+  });
+  searchInput.addEventListener('input',function(){
+    keyword=searchInput.value;
+    applyFilter();
+  });
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('is-liked');
+      var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      btn.textContent=(liked?'👍 ':'👍 ')+(liked?base+1:base);
+      showToast(liked?'已点赞这部作品':'已取消点赞');
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('is-faved');
+      btn.setAttribute('aria-pressed',faved?'true':'false');
+      btn.textContent=faved?'★ 收藏':'☆ 收藏';
+      showToast(faved?'已加入收藏，稍后可在片单中快速找到':'已取消收藏');
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('active');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('active');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('active');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 6. 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享猛料原创视频');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，欢迎分享猛料原创视频');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 7. 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
